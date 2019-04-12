@@ -1,8 +1,4 @@
----
-id: KeyValueStore
-title: Key-Value Store
-sidebar_label: Key-Value Store
----
+# Key-Value Store
 
 Key-Value stores allow you to store objects based on an external key. Similar to Java `Maps<Key, Value>` where the Value is the defined object. 
 
@@ -38,7 +34,7 @@ A default constructor is required to instantiate the class when reading from the
 
 If there is a field which does not have an @Attribute annotation then when it is read from the table it will be given its default value.
 
-To interact with a KeyValueStore see [Key Value Store Client](clients/KeyValueStoreClient.md)
+To interact with a KeyValueStore see [Key Value Store Client](KeyValueStoreClient)
 
 
 

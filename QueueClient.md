@@ -1,8 +1,4 @@
----
-id: QueueClient
-title: Queue Client
-sidebar_label: Queue Client
----
+# Queue Client
 
 A queue client allows you to send messages to a queue.
 

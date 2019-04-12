@@ -1,8 +1,4 @@
----
-id: NotificationClient
-title: Notification Topic Client
-sidebar_label: Notification Topic Client
----
+# Notification Topic Client
 
 A notification topic client allows you to send notifications to the topic, as well as create and remove subscriptions. 
 

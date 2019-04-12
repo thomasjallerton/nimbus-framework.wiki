@@ -1,8 +1,4 @@
----
-id: QueueFunction
-title: Queue Function
-sidebar_label: Queue Function
----
+# Queue Function
 
 A queue function will be triggered when an item is added to a queue. Unlike a notification topic, consumers compete to with each other. This means that only one consumer will ingest the new item(s), unlike a notification where all consumers ar notified about a new object. 
 

@@ -1,8 +1,4 @@
----
-id: DocumentStoreClient
-title: Document Store Client
-sidebar_label: Document Store Client
----
+# Document Store Client
 
 A document store client allows you to interact with a document store in a manner that is similar to a `Set<>`. 
 

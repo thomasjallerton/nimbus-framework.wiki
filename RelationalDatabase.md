@@ -1,8 +1,4 @@
----
-id: RelationalDatabase
-title: Relational Database
-sidebar_label: Relational Database
----
+# Relational Database
 
 A traditional relational database deployment.
 

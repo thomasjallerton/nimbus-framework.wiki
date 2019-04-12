@@ -1,8 +1,5 @@
----
-id: WebSocketServerlessFunctionClient
-title: WebSocket Management Client
-sidebar_label: WebSocket Management Client
----
+# WebSocket Management Client
+
 
 A `ServerlessFunctionWebSocketClient` allows a `@WebSocketServerlessFunction` to send messages along websockets to ConnectionIds. 
 

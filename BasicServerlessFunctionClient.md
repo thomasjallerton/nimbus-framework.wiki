@@ -1,8 +1,4 @@
----
-id: BasicServerlessFunctionClient
-title: Basic Serverless Function Client
-sidebar_label: Basic Serverless Function Client
----
+# Basic Serverless Function Client
 
 A basic serverless function client allows you to invoke `@BasicServerlessFunctions`.
 

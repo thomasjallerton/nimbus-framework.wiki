@@ -1,8 +1,4 @@
----
-id: FileStorageClient
-title: File Storage Client
-sidebar_label: File Storage Client
----
+# File Storage Client
 
 A file storage client you to read and write files from a file storage bucket. 
 
@@ -16,7 +12,7 @@ To get an instance of a `FileStorageClient` you do:
 FileStorageClient client = ClientBuilder.getFileStorageClient(bucketName);
 ```
 
-In addition the serverless function from which the client is used needs to be annotated with `@UsesFileStorageBucket(bucketName)`, to handle cloud permissions, as well as creating the bucket if it does not exist in the project. Bucket naming has the same rules as in [@FileStorageBucket](../FileStorageBucket.md). 
+In addition the serverless function from which the client is used needs to be annotated with `@UsesFileStorageBucket(bucketName)`, to handle cloud permissions, as well as creating the bucket if it does not exist in the project. Bucket naming has the same rules as in [@FileStorageBucket](FileStorageBucket). 
 
 In this example `bucketName` would be replaced with the name of your bucket. 
 

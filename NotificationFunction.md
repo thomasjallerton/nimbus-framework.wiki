@@ -1,8 +1,4 @@
----
-id: NotificationFunction
-title: Notification Function
-sidebar_label: Notification Function
----
+# Notification Function
 
 A notification function is one which will be triggered whenever an item is posted to a notification topic. There can be multiple listeners to the topic, each which will be triggered when a new item is posted. 
 

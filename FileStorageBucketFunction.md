@@ -1,8 +1,4 @@
----
-id: FileStorageBucketFunction
-title: File Storage Function
-sidebar_label: File Storage Function
----
+# File Storage Function
 
 A file storage function is triggered whenever a File Storage Bucket either has an item created or deleted. This annotation will create the bucket if it does not already exist within the project. 
 
@@ -19,11 +15,11 @@ class FileStorageHandlers {
 }
 ```
 
-The bucket name requirements are the same as they are in [@FileStorageBucket](../FileStorageBucket.md). 
+The bucket name requirements are the same as they are in [@FileStorageBucket](FileStorageBucket). 
 
 As with all serverless functions, a file storage function must be inside of a class with a default constructor available. 
 
-It is important to note that the actual file data is not an available parameter, it must be read from the file bucket using a [FileStorageClient](../../clients/FileStorageClient.md) and the file key available in the event parameter. 
+It is important to note that the actual file data is not an available parameter, it must be read from the file bucket using a [FileStorageClient](FileStorageClient) and the file key available in the event parameter. 
 
 ## Method Details
 ### Parameters

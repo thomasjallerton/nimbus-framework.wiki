@@ -1,8 +1,4 @@
----
-id: DocumentStore
-title: Document Store
-sidebar_label: Document Store
----
+# Document Store
 
 Document Stores allow you to store objects where the primary key is defined within them. It acts similar to a Java `Set<StoredObject>` where the comparison is done on the primary key field.
 
@@ -50,7 +46,7 @@ A default constructor is required to instantiate the class when reading from the
 
 If there is a field which does not have either a @Key or @Attribute annotation then when it is read from the table it will be given its default value.
 
-To interact with a DocumentStore see [Document Store Client](../clients/DocumentStoreClient.md)
+To interact with a DocumentStore see [Document Store Client](DocumentStoreClient)
 
 ## Annotation Specification
 ### @DocumentStore

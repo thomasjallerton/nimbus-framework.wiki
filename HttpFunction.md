@@ -1,8 +1,4 @@
----
-id: HttpFunction
-title: HTTP Function
-sidebar_label: HTTP Function
----
+# HTTP Function
 
 HTTP functions are used to build up a REST api for your project. You can only have one REST api in a nimbus project (i.e. there will be only one endpoint). 
 

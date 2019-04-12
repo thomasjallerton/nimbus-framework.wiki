@@ -1,8 +1,4 @@
----
-id: FileStorageBucket
-title: File Storage Bucket
-sidebar_label: File Storage Bucket
----
+# File Storage Bucket
 
 File Storage buckets allow you to store files of any type, for example images or videos. The file storage buckets can also be designated as a static website that is exposed to the public. 
 

@@ -1,13 +1,9 @@
----
-id: BasicFunction
-title: Basic Function
-sidebar_label: Basic Function
----
+# Basic Function
 
 A basic function does not rely on any other cloud resource to be triggered. It can be invoked from other functions, possibly returning some data, or triggered on a cron schedule.
 
 ## Basic Usage
-A method is annotated with `@BasicServerlessFunction`. This allows it to be invoked by a [BasicServerlessFunctionClient](../../clients/BasicServerlessFunctionClient.md). 
+A method is annotated with `@BasicServerlessFunction`. This allows it to be invoked by a [BasicServerlessFunctionClient](BasicServerlessFunctionClient). 
 
 For example:
 

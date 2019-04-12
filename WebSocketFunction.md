@@ -1,8 +1,4 @@
----
-id: WebSocketFunction
-title: WebSocket Function
-sidebar_label: WebSocket Function
----
+# WebSocket Function
 
 WebSocket functions allow you to build up a WebSocket API for realtime communication with clients. You can only have one WebSocket API in a nimbus project (i.e. only one endpoint).
 
@@ -46,7 +42,7 @@ A WebSocket serverless function method can have at most two parameters. One of t
 The order of the parameters supplied to the method does not matter, and one or both can be left out.
 
 ### Return type
-The return type is unused in the cloud, instead to send a message back to the client you should use the [ServerlessFunctionWebSocketClient](../../clients/WebSocketServerlessFunctionClient.md). This class allows you to send messages to a ConnectionId. It is important to note that messages cannot be sent to a client until after the `$connect` function has returned. 
+The return type is unused in the cloud, instead to send a message back to the client you should use the [ServerlessFunctionWebSocketClient](WebSocketServerlessFunctionClient.md). This class allows you to send messages to a ConnectionId. It is important to note that messages cannot be sent to a client until after the `$connect` function has returned. 
 
 #### Connection Method Details
 To accept a client connection the function must return successfully (i.e. no exceptions). If you want to refuse a client connection this function must throw an exception (this is caught by nimbus and translated to a refused connection). You also cannot sent messages to a client until this method has returned successfully. 

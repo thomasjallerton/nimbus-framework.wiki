@@ -1,8 +1,4 @@
----
-id: UnitTests
-title: Unit Testing
-sidebar_label: Unit Testing
----
+# Unit Testing
 
 The nimbus framework provides some useful features to test that your functions work correctly by simulating the cloud environment. This allows you to check that a chain of function triggers is what you expect, that your functions are triggered with the correct output, and that stores have the items you expect in them.
 

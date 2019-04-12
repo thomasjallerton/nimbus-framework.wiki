@@ -1,8 +1,4 @@
----
-id: AfterDeployment
-title: After Deployment Function
-sidebar_label: After Deployment Function
----
+# After Deployment Function
 
 After deployment functions are functions that are run once after any deployment. They are useful as they allow you to put constant data into your stores, for example setting up a test user account or creating your database schema.
 

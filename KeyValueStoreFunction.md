@@ -1,8 +1,4 @@
----
-id: KeyValueStoreFunction
-title: Key-Value Store Function
-sidebar_label: Key-Value Store Function
----
+# Key-Value Store Function
 
 A Key-Value Store serverless function is triggered when a key-value store is changed, whether that is an insert, delete or update. 
 

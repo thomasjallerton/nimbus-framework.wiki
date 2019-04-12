@@ -1,14 +1,10 @@
----
-id: LocalServer
-title: Local Server
-sidebar_label: Local Server
----
+# Local Server
 
 For the times when unit tests are not enough, nimbus allows you to run a more extensive local deployment so you can locally interact with your REST and WebSocket APIs or your static websites.
 
 ## Basic Usage
 
-Again we use the LocalNimbusDeployment class. You create a new instance and then call a start server function. The constructor is similar to how it was described in the [Unit Tests](UnitTests.md) documentation, however you now may want to specify the HTTP port and WebSocket port. These default to 8080 and 8081, respectively. 
+Again we use the LocalNimbusDeployment class. You create a new instance and then call a start server function. The constructor is similar to how it was described in the [Unit Tests](UnitTests) documentation, however you now may want to specify the HTTP port and WebSocket port. These default to 8080 and 8081, respectively. 
 
 Here is the function we want to deploy:
 ```java

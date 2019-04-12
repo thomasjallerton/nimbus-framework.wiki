@@ -1,8 +1,4 @@
----
-id: DatabaseClient
-title: Relational Database Client
-sidebar_label: Relational Database Client
----
+# Relational Database Client
 
 A database client allows you to obtain an active connection to a relational database. 
 

@@ -1,8 +1,4 @@
----
-id: EnvironmentVariableClient
-title: Environment Variable Client
-sidebar_label: Environment Variable Client
----
+# Environment Variable Client
 
 The `EnvironmentVariableClient` allows you to access your function environment variables set with `@EnvironmentVariable`. 
 

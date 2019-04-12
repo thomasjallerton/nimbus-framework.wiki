@@ -1,8 +1,4 @@
----
-id: DocumentStoreFunction
-title: Document Store Function
-sidebar_label: Document Store Function
----
+# Document Store Function
 
 A Document Store serverless function is triggered when a document store is changed, whether that is an insert, delete or update. 
 

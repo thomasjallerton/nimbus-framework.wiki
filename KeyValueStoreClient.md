@@ -1,8 +1,4 @@
----
-id: KeyValueStoreClient
-title: Key-Value Store Client
-sidebar_label: Key-Value Store Client
----
+# Key-Value Store Client
 
 A key-value store client allows you to interact with a key-value store in a manner that is similar to a `Map<>`. 
 
